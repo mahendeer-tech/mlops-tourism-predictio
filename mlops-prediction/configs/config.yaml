@@ -1,0 +1,15 @@
+# Data Preparation Config for VisitWithUs_MLOps
+raw_data_path: '../data/tourism.csv'
+output_dir: '../data'
+target_col: 'Booked'
+drop_cols:
+  - id
+  - tourist_id
+features:  # NEW: List of explanatory vars (or 'all_except_target' to auto-infer)
+  - Age
+  - Gender
+  - Occupation
+  - Income  # Add all your actual feature cols here; exclude target & drops
+test_size: 0.2
+random_state: 42
+hf_repo: 'yourusername/VisitWithUs_MLOps'  # optional

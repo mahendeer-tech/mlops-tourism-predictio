@@ -1,0 +1,11 @@
+# core
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+mlflow
+datasets
+huggingface_hub
+flask
+pyyaml
